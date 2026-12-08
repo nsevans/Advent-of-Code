@@ -52,7 +52,7 @@ public abstract class BasePuzzleGenerator(GeneratorContext context) : IPuzzleGen
             .Replace("<year>", _context.Year.ToString())
             .Replace("<day>", _context.Day.ToString())
             .Replace("<displayday>", _context.DisplayDay)
-            .Replace("<title>", _context.Day.ToString());
+            .Replace("<title>", _context.Title.ToString());
 
         if (partNumber != null)
             populatedFile = populatedFile

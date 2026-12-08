@@ -16,7 +16,7 @@ namespace AdventOfCode.Puzzles.Year_2026.Day_06;
 /// </summary>
 public abstract class Day_06 : BasePythonSolver
 {
-    public override string Title => "6";
+    public override string Title => "Obscured Airfield";
     public override int Day => 6;
     public override int Year => 2026;
 }
